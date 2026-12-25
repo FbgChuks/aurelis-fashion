@@ -8,7 +8,7 @@ A luxury fashion e-commerce website for Aurelis, a Lagos fashion house presentin
 - Filterable shop with 8 products, size selection and prices in naira
 - Working bag drawer with quantities, delivery threshold and totals
 - Checkout form with order confirmation reference
-- Lookbook, atelier story, private fitting request form
+- Lookbook, studio story, private fitting request form
 - Size guide, care and delivery FAQ, newsletter signup
 - Fully responsive, accessible navigation and forms
 

@@ -3,9 +3,9 @@ const products=[
 {id:1,name:"Noir Column Dress",cat:"women",price:185000,img:U("1524504388940-b1c1722653e1"),badge:"Look 01",sizes:["XS","S","M","L"]},
 {id:2,name:"Ivory Tailored Set",cat:"women",price:164000,img:U("1496747611176-843222e1e57c"),badge:"New",sizes:["S","M","L","XL"]},
 {id:3,name:"Milan Long Coat",cat:"women",price:228000,img:U("1539109136881-3be0616acf4b"),badge:"Limited",sizes:["S","M","L"]},
-{id:4,name:"Gallery Wrap Dress",cat:"women",price:142000,img:U("1572804013309-59a88b7e92f1"),badge:"Atelier pick",sizes:["XS","S","M","L","XL"]},
+{id:4,name:"Gallery Wrap Dress",cat:"women",price:142000,img:U("1572804013309-59a88b7e92f1"),badge:"Studio pick",sizes:["XS","S","M","L","XL"]},
 {id:5,name:"Ivory Crew Tee",cat:"men",price:78000,img:U("1552374196-c4e7ffc6e126"),badge:"New",sizes:["S","M","L","XL"]},
-{id:6,name:"Ivory Atelier Sweatshirt",cat:"men",price:64000,img:U("1620799140408-edc6dcb6d633"),badge:"Natural fibre",sizes:["S","M","L","XL"]},
+{id:6,name:"Ivory Studio Sweatshirt",cat:"men",price:64000,img:U("1620799140408-edc6dcb6d633"),badge:"Natural fibre",sizes:["S","M","L","XL"]},
 {id:7,name:"Aurelis Garden Tote",cat:"accessories",price:196000,img:U("1591561954557-26941169b49e"),badge:"Hand finished",sizes:["One size"]},
 {id:8,name:"Gold Line Earrings",cat:"accessories",price:58000,img:U("1617038220319-276d3cfab638"),badge:"Gold finish",sizes:["One size"]}
 ];
