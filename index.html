@@ -1,16 +1,165 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aurelis — Contemporary fashion, made in Lagos</title><meta name="description" content="Aurelis: Contemporary fashion, made in Lagos. Limited pieces cut from premium fabrics, designed in Lagos and shipped worldwide.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111111'/><text x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-family='Georgia'>AN</text></svg>">
-<link rel="stylesheet" href="styles.css"></head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header><a class="logo" href="#">Aurelis</a><nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav><button id="navBtn" aria-label="Menu">☰</button></header>
-<main id="main">
-<section class="hero"><p class="eyebrow">Contemporary fashion, made in Lagos</p><h1>Quiet luxury for every day.</h1><p>Limited pieces cut from premium fabrics, designed in Lagos and shipped worldwide.</p><a class="btn" href="#services">Shop the collection</a></section>
-<section id="services"><h2>What we do</h2><div class="grid"><article class="card"><h3>New Season</h3><p>Structured blazers, fluid dresses and tailored separates.</p></article><article class="card"><h3>Made to Measure</h3><p>Fittings in studio with delivery in 10 to 14 days.</p></article><article class="card"><h3>Worldwide Shipping</h3><p>Tracked delivery to Nigeria, UK, USA and UAE.</p></article></div></section>
-<section id="shop"><h2>Shop</h2><div class="tabs"><button class="tab active" data-f="all">All</button><button class="tab" data-f="women">Women</button><button class="tab" data-f="men">Men</button><button class="tab" data-f="accessories">Accessories</button></div><div id="grid" class="grid"></div></section>
-<aside id="drawer" aria-label="Shopping bag"><h2>Your bag</h2><ul id="bag"></ul><p><strong>Total: <span id="bagTotal">₦0</span></strong></p><button class="btn" id="checkout">Checkout</button><p id="bagMsg" role="status"></p></aside>
-<section id="about"><h2>About Aurelis</h2><p>We are a Lagos-based team focused on clear communication, fair pricing and reliable follow-through. Every enquiry gets a named contact and a written next step.</p></section>
-<section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:care@aurelis.example">care@aurelis.example</a><br>Phone: +234 800 555 0103<br>Open Monday to Saturday, 9am to 6pm.</p></section>
-</main><footer><p>© 2026 Aurelis. All rights reserved.</p></footer>
-<script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelis — Contemporary fashion, made in Lagos</title>
+<meta name="description" content="Aurelis is a Lagos fashion house creating limited contemporary womenswear, menswear and accessories. Shop the Harmattan Edit, explore the lookbook and book a private fitting.">
+<meta property="og:title" content="Aurelis — The Harmattan Edit"><meta property="og:description" content="Sculptural silhouettes, natural fibres and gold-thread detail. Designed and finished in Lagos."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='38' fill='%23c6a15b' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to shop</a>
+<div class="announce"><span>Lagos atelier</span><span>Complimentary delivery in Nigeria over ₦150,000</span><span>Private fittings by appointment</span></div>
+<header class="header" id="top">
+  <nav class="nav-left" aria-label="Primary">
+    <a href="#collections">Collections</a><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#atelier">Atelier</a>
+  </nav>
+  <a class="wordmark" href="#top" aria-label="Aurelis home">AURELIS</a>
+  <div class="nav-right">
+    <a href="#fitting">Book a fitting</a>
+    <button class="bag-btn" id="openBag" aria-haspopup="dialog">Bag <span id="bagCount">0</span></button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#collections">Collections</a><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#atelier">Atelier</a><a href="#fitting">Book a fitting</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="heroTitle">
+  <p class="hero-side">Harmattan Edit — 26</p>
+  <div class="hero-copy">
+    <p class="eyebrow">New season · Limited pieces</p>
+    <h1 id="heroTitle">Gold light,<br><em>cut in cloth.</em></h1>
+    <p class="lede">Sculptural silhouettes in silk, linen and hand-finished cotton. Designed in Lagos, made in small runs, and finished with a single line of gold thread.</p>
+    <div class="hero-actions"><a class="btn dark" href="#shop">Shop the edit</a><a class="text-link" href="#lookbook">View lookbook <span>→</span></a></div>
+    <dl class="hero-notes"><div><dt>Atelier</dt><dd>Victoria Island, Lagos</dd></div><div><dt>Runs</dt><dd>40 pieces per style</dd></div><div><dt>Fittings</dt><dd>Thu–Sat, by appointment</dd></div></dl>
+  </div>
+  <figure class="hero-main"><img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=1400&q=85" alt="Model wearing a flowing Aurelis evening dress" fetchpriority="high"><figcaption>Look 01 — Blush Field Dress</figcaption></figure>
+  <figure class="hero-small"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85" alt="Gold Aurelis earring detail"><figcaption>Hand-cast brass, gold finish</figcaption></figure>
+  <p class="hero-ghost" aria-hidden="true">AURELIS</p>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>Natural fibres ✦ Small runs ✦ Lagos atelier ✦ Gold-thread finish ✦ Natural fibres ✦ Small runs ✦ Lagos atelier ✦ Gold-thread finish ✦</div></div>
+
+<section class="intro">
+  <p class="section-no">01 — The house</p>
+  <h2>Clothes for the hour<br>when the city <em>turns gold.</em></h2>
+  <div class="intro-grid">
+    <p>Aurelis began with one question: what does Lagos luxury look like when it stops borrowing? The answer is in the cut — long lines, open backs, sleeves that move — and in cloth chosen for heat, light and ceremony.</p>
+    <p>Every style is patterned, sampled and finished in our Victoria Island atelier. We cut forty pieces, no more. When a style sells through, the pattern is retired and the next edit begins.</p>
+    <a class="text-link" href="#atelier">Inside the atelier <span>→</span></a>
+  </div>
+</section>
+
+<section class="collections" id="collections">
+  <div class="section-head"><p class="section-no">02 — Collections</p><h2>Three ways<br>to wear <em>the light</em></h2></div>
+  <div class="collection-grid">
+    <article class="collection c1"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1000&q=85" alt="Woman in a white Aurelis tailored look" loading="lazy"><div><p>Women</p><h3>Ivory Hour</h3><span>14 pieces</span><a href="#shop" data-filter-link="women">Shop women →</a></div></article>
+    <article class="collection c2"><img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=1000&q=85" alt="Man in Aurelis relaxed tailoring" loading="lazy"><div><p>Men</p><h3>Quiet Tailoring</h3><span>9 pieces</span><a href="#shop" data-filter-link="men">Shop men →</a></div></article>
+    <article class="collection c3"><img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=1000&q=85" alt="Aurelis garden-print tote bag" loading="lazy"><div><p>Accessories</p><h3>Objects in Gold</h3><span>11 pieces</span><a href="#shop" data-filter-link="accessories">Shop accessories →</a></div></article>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="section-head shop-head"><div><p class="section-no">03 — Shop</p><h2>The Harmattan <em>Edit</em></h2></div>
+  <div class="filters" role="group" aria-label="Filter products">
+    <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="women">Women</button><button class="filter" data-filter="men">Men</button><button class="filter" data-filter="accessories">Accessories</button>
+  </div></div>
+  <p class="shop-note" id="shopNote" aria-live="polite">Showing all 8 pieces. Select a size, then add to bag.</p>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="banner">
+  <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1800&q=85" alt="Inside the Aurelis boutique" loading="lazy">
+  <div><p class="eyebrow light">The boutique</p><h2>Come and stand<br>in the light.</h2><p>14 Adeola Odeku Street, Victoria Island. Open Monday to Saturday, 10am–7pm. Private fittings Thursday to Saturday.</p><a class="btn light-btn" href="#fitting">Book a private fitting</a></div>
+</section>
+
+<section class="lookbook" id="lookbook">
+  <div class="section-head"><p class="section-no">04 — Lookbook</p><h2>Shot at dusk,<br><em>worn after dark</em></h2></div>
+  <div class="look-grid">
+    <figure class="look l1"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Lookbook model in a bold Aurelis silhouette" loading="lazy"><figcaption>Look 04 — Burgundy city coat</figcaption></figure>
+    <figure class="look l2"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Aurelis garments on the atelier rail" loading="lazy"><figcaption>Look 07 — The atelier rail</figcaption></figure>
+    <figure class="look l3"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85" alt="Lookbook model in Aurelis blush trousers" loading="lazy"><figcaption>Look 09 — Blush trouser</figcaption></figure>
+    <figure class="look l4"><img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=1100&q=85" alt="Street style look from the Aurelis edit" loading="lazy"><figcaption>Look 12 — Teal jumpsuit</figcaption></figure>
+    <div class="look-copy"><p class="eyebrow">Styling note</p><h3>One gold line is enough.</h3><p>Our stylists pair each piece with bare skin, flat sandals or a single sculptural earring. The cloth does the talking.</p><a class="text-link" href="#shop">Shop the looks <span>→</span></a></div>
+  </div>
+</section>
+
+<section class="atelier" id="atelier">
+  <figure><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1300&q=85" alt="Garments hanging in the Aurelis atelier" loading="lazy"></figure>
+  <div class="atelier-copy"><p class="section-no">05 — Atelier</p><h2>Patterned, cut and<br>finished <em>by hand</em></h2>
+  <p>Twelve tailors, two pattern cutters and one gold-thread embroiderer share a sunlit floor above the boutique. Nothing leaves until it has been worn, walked in and checked against the light.</p>
+  <ul class="craft-list"><li><strong>Natural fibres</strong><span>Silk, linen, cotton voile and wool crepe from traceable mills.</span></li><li><strong>Forty-piece runs</strong><span>Small enough to finish properly, large enough to matter.</span></li><li><strong>Lifetime repairs</strong><span>Seams, hems and gold thread restored free, forever.</span></li></ul></div>
+</section>
+
+<section class="fitting" id="fitting">
+  <div><p class="section-no">06 — Private fitting</p><h2>An hour,<br>a rail of clothes,<br><em>no audience.</em></h2><p>Tell us the occasion and your size. We prepare a rail before you arrive, with tea, a tailor on hand and honest advice.</p>
+  <p class="contact-line">Prefer to talk? <a href="mailto:atelier@aurelis.example">atelier@aurelis.example</a> · +234 800 555 0103</p></div>
+  <form id="fittingForm" novalidate>
+    <label>Full name<input name="name" autocomplete="name" required placeholder="Your name"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <div class="form-row"><label>Preferred date<input name="date" type="date" required></label><label>Size<select name="size" required><option value="">Select</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>Not sure</option></select></label></div>
+    <label>Occasion<textarea name="occasion" rows="3" placeholder="Wedding guest, gallery opening, new-season wardrobe…"></textarea></label>
+    <button class="btn dark" type="submit">Request fitting</button>
+    <p class="form-msg" id="fittingMsg" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="faq">
+  <div class="section-head"><p class="section-no">07 — Care &amp; sizing</p><h2>Before you <em>ask</em></h2></div>
+  <div class="faq-grid">
+    <div class="size-guide"><h3>Size guide</h3><table><thead><tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hip</th></tr></thead><tbody><tr><td>XS</td><td>32"</td><td>25"</td><td>35"</td></tr><tr><td>S</td><td>34"</td><td>27"</td><td>37"</td></tr><tr><td>M</td><td>36"</td><td>29"</td><td>39"</td></tr><tr><td>L</td><td>39"</td><td>32"</td><td>42"</td></tr><tr><td>XL</td><td>42"</td><td>35"</td><td>45"</td></tr></tbody></table><p>Between sizes? Aurelis cuts long and relaxed. Size down for structure, up for drape.</p></div>
+    <div class="accordion">
+      <details><summary>Delivery and returns</summary><p>Lagos delivery in 1–2 working days, nationwide in 3–5. Complimentary over ₦150,000. Unworn pieces may be returned within 14 days; made-to-measure pieces are final sale.</p></details>
+      <details><summary>Alterations</summary><p>First alteration is complimentary within 30 days of purchase. Bring the piece to the boutique or book a fitting and we will pin it with you.</p></details>
+      <details><summary>Care</summary><p>Silk and gold-thread pieces: dry clean. Linen and cotton: cold gentle wash, dry in shade, steam rather than iron.</p></details>
+      <details><summary>Made to measure</summary><p>Selected silhouettes can be cut to your measurements in 3–4 weeks. A 50% deposit begins the pattern.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <p class="eyebrow">The gold list</p><h2>First sight of<br>every <em>edit.</em></h2>
+  <p>One letter a month. New pieces, atelier notes and fitting invitations before they open to the public.</p>
+  <form id="newsletterForm" novalidate><label class="sr" for="newsEmail">Email address</label><input id="newsEmail" type="email" required placeholder="Your email address"><button type="submit">Join the list</button></form>
+  <p class="form-msg" id="newsMsg" aria-live="polite"></p>
+</section>
+</main>
+
+<footer>
+  <div class="footer-top"><p class="footer-mark">AURELIS</p><p>Contemporary fashion,<br>made in Lagos.</p></div>
+  <div class="footer-grid">
+    <div><h3>Boutique</h3><p>14 Adeola Odeku Street<br>Victoria Island, Lagos<br>Mon–Sat, 10am–7pm</p></div>
+    <div><h3>Shop</h3><a href="#collections">Collections</a><a href="#shop">The Harmattan Edit</a><a href="#lookbook">Lookbook</a><a href="#fitting">Private fitting</a></div>
+    <div><h3>House</h3><a href="#atelier">Atelier</a><a href="#fitting">Made to measure</a><a href="#shop">Lifetime repairs</a></div>
+    <div><h3>Contact</h3><a href="mailto:atelier@aurelis.example">atelier@aurelis.example</a><a href="tel:+2348005550103">+234 800 555 0103</a><p>Instagram · Pinterest</p></div>
+  </div>
+  <div class="footer-base"><span>© 2026 Aurelis. All rights reserved.</span><span>Designed and finished in Lagos</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+  <div class="drawer-head"><h2 id="bagTitle">Your bag</h2><button id="closeBag" aria-label="Close bag">×</button></div>
+  <div id="bagItems"></div>
+  <div class="bag-empty" id="bagEmpty"><p>Your bag is empty.</p><a class="btn dark" href="#shop" id="emptyShop">Shop the edit</a></div>
+  <div class="bag-summary" id="bagSummary" hidden>
+    <p><span>Subtotal</span><strong id="subTotal">₦0</strong></p>
+    <p><span>Delivery</span><strong id="deliveryCost">₦0</strong></p>
+    <p class="grand"><span>Total</span><strong id="grandTotal">₦0</strong></p>
+    <p class="delivery-note" id="deliveryNote"></p>
+    <form id="checkoutForm" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Delivery city<input name="city" required placeholder="Lagos"></label>
+      <button class="btn dark full" type="submit">Place order</button>
+      <p class="form-msg" id="checkoutMsg" aria-live="polite"></p>
+    </form>
+  </div>
+</aside>
+<p class="toast" id="toast" aria-live="polite"></p>
+<script src="script.js"></script>
+</body></html>

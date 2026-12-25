@@ -1,11 +1,18 @@
-# Aurelis — Fashion Store Website
+# Aurelis — Contemporary Fashion, Lagos
 
-Portfolio project built by Mr. Mekky / TechOctopus NG.
+A luxury fashion e-commerce website for Aurelis, a Lagos fashion house presenting the Harmattan Edit: womenswear, menswear and accessories in limited runs.
 
-A responsive multi-section website with working JavaScript interactions, accessible semantic HTML, SEO meta and inline SVG favicon. No backend; forms show a success state.
-
-## Run locally
-Open `index.html` in a browser, or serve the folder with any static server.
+## Features
+- Asymmetric editorial hero with lookbook photography
+- Collection stories for women, men and accessories
+- Filterable shop with 8 products, size selection and prices in naira
+- Working bag drawer with quantities, delivery threshold and totals
+- Checkout form with order confirmation reference
+- Lookbook, atelier story, private fitting request form
+- Size guide, care and delivery FAQ, newsletter signup
+- Fully responsive, accessible navigation and forms
 
 ## Tech
-HTML, CSS, vanilla JavaScript.
+HTML, CSS and vanilla JavaScript. Photography via Unsplash. No build step: open `index.html` or deploy to GitHub Pages.
+
+Portfolio project by Mr. Mekky, TechOctopus NG.
